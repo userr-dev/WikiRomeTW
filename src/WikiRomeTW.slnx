@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WikiRomeTW.Client/WikiRomeTW.Client.csproj" />
+  <Project Path="WikiRomeTW.Domain/WikiRomeTW.Domain.csproj" />
+</Solution>
