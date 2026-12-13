@@ -1,0 +1,13 @@
+.chip {
+    background-color: var(--panel-bg-color);
+    border: 1px solid var(--line-color);
+    border-radius: 25px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.btn-check:checked + .chip
+{
+    background-color: #d4505f;
+    border: 1px solid #d4505f;
+}

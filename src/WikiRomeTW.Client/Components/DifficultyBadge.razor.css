@@ -1,0 +1,30 @@
+.difficulty-badge {
+    color: var(--difficulty-color);
+}
+
+.difficulty-low {
+    --difficulty-color: #3ba000;
+}
+
+.difficulty-medium {
+    --difficulty-color: #d46400;
+}
+
+.difficulty-hard {
+    --difficulty-color: #a00000;
+}
+
+.difficulty-veryhard {
+    --difficulty-color: #6500a0;
+}
+
+.pips i{
+    width: .75rem;
+    height: .75rem;
+    border-radius: 50%;
+    border: 2px solid var(--difficulty-color);
+}
+
+.pips i.on {
+    background: var(--difficulty-color);
+}

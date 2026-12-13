@@ -1,0 +1,14 @@
+<div class="d-inline-flex align-items-center gap-2 difficulty-badge difficulty-@(Difficulty.ToString().ToLowerInvariant())">
+    <div class="pips d-inline-flex gap-1">
+        @for (int i = 0; i < 4; i++)
+        {
+            <i class="@((int)Difficulty >= i ? "on" : null)"></i>
+        }
+    </div>
+    <span class="fw-bold">@(Difficulty == FactionDifficulty.VeryHard ? "Very Hard" : Difficulty)</span>
+</div>
+
+@code {
+    [Parameter]
+    public FactionDifficulty Difficulty { get; set; }
+}

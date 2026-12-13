@@ -1,9 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --roman-houses-color: #a3262f;
+    --barbarian-color: #4d6b3a;
+    --greek-color: #2f5fa8;
+    --egyptian-color: #d1a52a;
+    --eastern-color: #c4651f;
+    --carthaginian-color: #6b3a8f;
+    
+    --bg-color: #1a1f2c;
+    --panel-bg-color: #212738;
+    --text-color: #ebe8e1;
+    --text-gold-color: #d1a24c;
+    --line-color: #343b4f;
+    
+    --bs-body-color: var(--text-color);
+    --bs-heading-color: var(--text-color);
+}
+
 html, body {
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --bs-body-font-family: 'Noto Serif', Georgia, serif;
+    background-color: var(--bg-color);
 }
 
 h1:focus {
     outline: none;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Cinzel', Georgia, serif;
+    letter-spacing: .03em;
+    color: var(--bs-heading-color);
+}
+h1, .h1 { font-weight: 900; }
+h2, .h2 { font-weight: 700; font-size: 2rem; }
+
+.ff-cinzel {
+    font-family: 'Cinzel', Georgia, serif;
+}
+
+.text-gold {
+    color: var(--text-gold-color) !important;
 }
 
 a, .btn-link {
@@ -112,4 +150,37 @@ code {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
+}
+
+.grid {
+    display: grid;
+}
+
+.bg-roman-color {
+    background-color: var(--roman-houses-color);
+}
+.bg-barbarian-color {
+    background-color: var(--barbarian-color);
+}
+.bg-greek-color {
+    background-color: var(--greek-color);
+}
+.bg-egyptian-color {
+    background-color: var(--egyptian-color);
+}
+.bg-eastern-color {
+    background-color: var(--eastern-color);
+}
+.bg-carthaginian-color {
+    background-color: var(--carthaginian-color);
+}
+
+.info-card {
+    background-color: #212738; 
+    border-color: #343b4f;
+    transition: ease 0.3s all;
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
 }

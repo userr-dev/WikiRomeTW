@@ -1,0 +1,73 @@
+@page "/factions"
+
+@using System.Text.Json
+@using System.Text.Json.Serialization
+
+@inject HttpClient Http
+
+<h3>Factions</h3>
+
+<div class="d-flex gap-2">
+    @foreach (var culture in Enum.GetValues<FactionCulture>())
+    {
+        <Chip Id="@(culture.ToString())" Label="@culture.ToString()" IsChecked="@(_selectedCulture == culture)" ToggleCallback="() => _selectedCulture = culture"/>
+    }
+</div>
+
+<div class="grid mt-3 gap-4" style="grid-template-columns: repeat(auto-fill,minmax(300px,1fr));">
+    @if (_factions is null || _factionDescriptions is null)
+    {
+        <p><em>Loading...</em></p>
+    }
+    else
+    {
+        @foreach (var faction in _selectedCulture == FactionCulture.All ? _factions : _factions.Where(f => f.Culture == _selectedCulture))
+        {
+            <div class="card info-card">
+                <div class="card-header border-0 bg-@(faction.Culture.ToString().ToLowerInvariant())-color">
+                    <span>@faction.Culture</span>
+                </div>
+                <div class="card-body">
+                    <div class="d-flex gap-2 h-100">
+                        <img class="align-self-center" height="100" width="100" src="https://ik.imagekit.io/userr/faction_icons/@(faction.Id).webp" alt="">
+                        <div class="d-flex flex-column">
+                            <h5 class="card-title text-center fw-bold">@faction.Name</h5>
+                            <p class="card-text">
+                                @_factionDescriptions[faction.Id]
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer d-flex justify-content-between" style="background-color: var(--panel-bg-color); border-color: var(--line-color)">
+                    <div class="d-flex align-self-end align-items-center mt-auto">
+                        <span class="icon icon-money"></span>
+                        <span class="text-gold fw-bold ff-cinzel">@faction.StartCapital</span>
+                    </div>
+                    <DifficultyBadge Difficulty="@faction.Difficulty"/>
+                </div>
+            </div>
+        }
+    }
+</div>
+
+@code {
+
+    private Faction[]? _factions;
+    private Dictionary<string, string>? _factionDescriptions;
+    
+    protected override async Task OnInitializedAsync()
+    {
+        var options = new JsonSerializerOptions
+        {
+            Converters = { new JsonStringEnumConverter(allowIntegerValues: false) },
+            PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+            WriteIndented = true
+        };
+        
+        _factions = await Http.GetFromJsonAsync<Faction[]>("data/factions.json", options);
+
+        _factionDescriptions = await Http.GetFromJsonAsync<Dictionary<string, string>>("data/factions_descriptions.json", options);
+    }
+
+    private FactionCulture _selectedCulture;
+}

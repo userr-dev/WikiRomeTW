@@ -1,0 +1,12 @@
+<div class="d-flex gap-2">
+    <input type="radio" class="btn-check" name="culture" id="@Id" autocomplete="off" checked="@IsChecked" @onchange="@ToggleCallback"/>
+    <label class="chip" for="@Id">@Label</label>
+</div>
+
+@code {
+    [Parameter] public string? Id { get; set; }
+    [Parameter] public string? Label { get; set; }
+    [Parameter] public bool IsChecked { get; set; }
+    
+    [Parameter] public EventCallback ToggleCallback { get; set; }
+}

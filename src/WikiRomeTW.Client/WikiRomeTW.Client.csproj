@@ -17,4 +17,20 @@
     <ProjectReference Include="..\WikiRomeTW.Domain\WikiRomeTW.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <_ContentIncludedByDefault Remove="wwwroot\sample-data\weather.json" />
+    <_ContentIncludedByDefault Remove="Components\Chip.razor" />
+    <_ContentIncludedByDefault Remove="Components\ChipSet.razor" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="Components\DifficultyBadge.razor">
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Update="Components\DifficultyBadge.razor.css">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
 </Project>

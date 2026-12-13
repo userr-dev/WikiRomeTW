@@ -1,0 +1,142 @@
+[
+  {
+    "id": "romans_julii",
+    "name": "Julii",
+    "culture": "roman",
+    "startCapital": 5000,
+    "difficulty": "low"
+  },
+  {
+    "id": "romans_brutii",
+    "name": "Brutii",
+    "culture": "roman",
+    "startCapital": 5000,
+    "difficulty": "low"
+  },
+  {
+    "id": "romans_scipii",
+    "name": "Scipii",
+    "culture": "roman",
+    "startCapital": 5000,
+    "difficulty": "low"
+  },
+  {
+    "id": "romans_senate",
+    "name": "Romans Senate",
+    "culture": "roman",
+    "startCapital": 5000,
+    "difficulty": "unplayable"
+  },
+  {
+    "id": "macedon",
+    "name": "Macedon",
+    "culture": "greek",
+    "startCapital": 5000,
+    "difficulty": "medium"
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt",
+    "culture": "egyptian",
+    "startCapital": 5000,
+    "difficulty": "low"
+  },
+  {
+    "id": "seleucid",
+    "name": "Seleucid",
+    "culture": "greek",
+    "startCapital": 3000,
+    "difficulty": "medium"
+  },
+  {
+    "id": "carthage",
+    "name": "Carthage",
+    "culture": "carthaginian",
+    "startCapital": 7000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "parthia",
+    "name": "Parthia",
+    "culture": "eastern",
+    "startCapital": 5000,
+    "difficulty": "veryHard"
+  },
+  {
+    "id": "pontus",
+    "name": "Pontus",
+    "culture": "eastern",
+    "startCapital": 3000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "gauls",
+    "name": "Gauls",
+    "culture": "barbarian",
+    "startCapital": 5000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "germans",
+    "name": "Germans",
+    "culture": "barbarian",
+    "startCapital": 5000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "britons",
+    "name": "Britons",
+    "culture": "barbarian",
+    "startCapital": 5000,
+    "difficulty": "medium"
+  },
+  {
+    "id": "armenia",
+    "name": "Armenia",
+    "culture": "eastern",
+    "startCapital": 3000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "dacia",
+    "name": "Dacia",
+    "culture": "barbarian",
+    "startCapital": 3000,
+    "difficulty": "veryHard"
+  },
+  {
+    "id": "greek_cities",
+    "name": "Greek Cities",
+    "culture": "greek",
+    "startCapital": 5000,
+    "difficulty": "medium"
+  },
+  {
+    "id": "numidia",
+    "name": "Numidia",
+    "culture": "carthaginian",
+    "startCapital": 3000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "scythia",
+    "name": "Scythia",
+    "culture": "barbarian",
+    "startCapital": 3000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "spain",
+    "name": "Spain",
+    "culture": "barbarian",
+    "startCapital": 3000,
+    "difficulty": "hard"
+  },
+  {
+    "id": "thrace",
+    "name": "Thrace",
+    "culture": "greek",
+    "startCapital": 3000,
+    "difficulty": "veryHard"
+  }
+]
