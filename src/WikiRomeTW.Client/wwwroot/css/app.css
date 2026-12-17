@@ -11,7 +11,7 @@
     --bg-color: #1a1f2c;
     --panel-bg-color: #212738;
     --text-color: #ebe8e1;
-    --text-gold-color: #d1a24c;
+    --gold-color: #d1a24c;
     --line-color: #343b4f;
     
     --bs-body-color: var(--text-color);
@@ -21,6 +21,7 @@
 html, body {
     --bs-body-font-family: 'Noto Serif', Georgia, serif;
     background-color: var(--bg-color);
+    color: var(--text-color);
 }
 
 h1:focus {
@@ -41,7 +42,7 @@ h2, .h2 { font-weight: 700; font-size: 2rem; }
 }
 
 .text-gold {
-    color: var(--text-gold-color) !important;
+    color: var(--gold-color) !important;
 }
 
 a, .btn-link {
