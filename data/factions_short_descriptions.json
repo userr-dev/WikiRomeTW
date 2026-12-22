@@ -1,0 +1,22 @@
+{
+  "romans_julii": "Highly trained infantry and supporting auxiliary troops, limited cavalry",
+  "romans_brutii": "Highly trained infantry and supporting auxiliary troops, limited cavalry",
+  "romans_scipii": "Highly trained infantry and supporting auxiliary troops, limited cavalry",
+  "romans_senate": "Highly trained infantry and supporting auxiliary troops, limited cavalry",
+  "macedon": "Hoplites and pike phalanxes plus powerful cavalry",
+  "egypt": "Good spearmen and foot archers along with swift cavalry and chariots",
+  "seleucid": "Powerful selection of phalanxes, heavy cataphract cavalry and elephants",
+  "carthage": "Flexible selection of all troop types, plus powerful elephants!",
+  "parthia": "Cavalry, including horse archers and powerful armoured cataphracts, weak infantry",
+  "pontus": "Flexible army of light infantry, phalanxes, heavy cavalry and chariots",
+  "gauls": "Strong close-combat infantry, but very limited cavalry",
+  "germans": "Axemen and specialist infantry with limited selection of cavalry",
+  "britons": "Fanatical barbarian infantry plus swift charioteers",
+  "armenia": "Horse archers including armoured cataphract archers but few infantry types",
+  "dacia": "Barbarian close-combat infantry including falxmen but very little cavalry",
+  "greek_cities": "Many hoplite phalanxes (including Spartans) and missile support but limited cavalry choice",
+  "numidia": "Light desert infantry and good cavalry including camel-mounted specialists",
+  "scythia": "Master horsemen and archers but almost no melee infantry",
+  "spain": "Good mix of fanatic barbarians and organised infantry with some cavalry support",
+  "thrace": "Good choice of hoplite phalanxes and barbarian close-combat specialists but limited cavalry"
+}
