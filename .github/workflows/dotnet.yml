@@ -19,7 +19,7 @@ jobs:
       uses: actions/setup-dotnet@v5
       with:
         dotnet-version: 11.x
-        dotnet-quality: preview
+        dotnet-quality: ga
 
     - name: Publish .NET Project
       run: dotnet publish src/WikiRomeTW.Client/WikiRomeTW.Client.csproj -c Release -o release --nologo
