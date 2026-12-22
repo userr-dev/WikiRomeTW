@@ -1,0 +1,43 @@
+:root {
+    /* Factions Color */
+    --julii-color: #9A1312;
+    --brutii-color: #4F7D3C;
+    --scipii-color: #2158A1;
+    --senate-color: #8C4ABD;
+    --macedon-color: #000000;
+    --egypt-color: #EEED81;
+    --seleucid-color: #917776;
+    --carthage-color: #F3F2F0;
+    --parthia-color: #9D3A8E;
+    --pontus-color: #095D73;
+    --gauls-color: #48B129;
+    --germans-color: #521423;
+    --britons-color: #5974AF;
+    --armenia-color: #1E6B4E;
+    --dacia-color: #6B4625;
+    --greek-cities-color: #B8B477;
+    --numidia-color: #344B53;
+    --scythia-color: #C96B17;
+    --spain-color: #7E6637;
+    --thrace-color: #6CB6B4;
+    --slave-color: #91876F;
+
+    /* Culture colors */
+    --roman-houses-color: #a3262f;
+    --barbarian-color: #4d6b3a;
+    --greek-color: #2f5fa8;
+    --egyptian-color: #d1a52a;
+    --eastern-color: #c4651f;
+    --carthaginian-color: #6b3a8f;
+
+    --bg-color: #1a1f2c;
+    --panel-bg-color: #212738;
+    --text-color: #ebe8e1;
+    --text-muted: #a3a9b8;
+    --gold-color: #d1a24c;
+    --line-color: #343b4f;
+
+    --bs-body-color: var(--text-color);
+    --bs-heading-color: var(--text-color);
+    --bs-secondary-color: var(--text-muted);
+}

@@ -1,23 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
 
-:root {
-    --roman-houses-color: #a3262f;
-    --barbarian-color: #4d6b3a;
-    --greek-color: #2f5fa8;
-    --egyptian-color: #d1a52a;
-    --eastern-color: #c4651f;
-    --carthaginian-color: #6b3a8f;
-    
-    --bg-color: #1a1f2c;
-    --panel-bg-color: #212738;
-    --text-color: #ebe8e1;
-    --gold-color: #d1a24c;
-    --line-color: #343b4f;
-    
-    --bs-body-color: var(--text-color);
-    --bs-heading-color: var(--text-color);
-}
-
 html, body {
     --bs-body-font-family: 'Noto Serif', Georgia, serif;
     background-color: var(--bg-color);
@@ -153,6 +135,10 @@ code {
     text-align: start;
 }
 
+.header {
+    background-color: #1d0a10;
+}
+
 .grid {
     display: grid;
 }
@@ -177,11 +163,19 @@ code {
 }
 
 .info-card {
-    background-color: #212738; 
-    border-color: #343b4f;
+    background-color: var(--panel-bg-color);
+    border-color: var(--line-color);
     transition: ease 0.3s all;
 }
 
 .info-card:hover {
     transform: translateY(-10px);
+}
+span.line {
+    display: block;
+    width: 34px;
+    height: 3px;
+    margin-top: 12px;
+    background: var(--gold-color);
+    border-radius: 2px;
 }

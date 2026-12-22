@@ -1,0 +1,143 @@
+.map-color {
+    display: block;
+    border-radius: 5px;
+    width: 1.5rem;
+    height: 1.5rem;
+    background: var(--map-color);
+}
+
+.map-color[data-faction="romans_julii"] {
+    --map-color: var(--julii-color);
+}
+.map-color[data-faction="romans_brutii"] {
+    --map-color: var(--brutii-color);
+}
+.map-color[data-faction="romans_scipii"] {
+    --map-color: var(--scipii-color);
+}
+.map-color[data-faction="romans_senate"] {
+    --map-color: var(--senate-color);
+}
+.map-color[data-faction="macedon"] {
+    --map-color: var(--macedon-color);
+}
+.map-color[data-faction="egypt"] {
+    --map-color: var(--egypt-color);
+}
+.map-color[data-faction="seleucid"] {
+    --map-color: var(--seleucid-color);
+}
+.map-color[data-faction="carthage"] {
+    --map-color: var(--carthage-color);
+}
+.map-color[data-faction="parthia"] {
+    --map-color: var(--parthia-color);
+}
+.map-color[data-faction="pontus"] {
+    --map-color: var(--pontus-color);
+}
+.map-color[data-faction="gauls"] {
+    --map-color: var(--gauls-color);
+}
+.map-color[data-faction="germans"] {
+    --map-color: var(--germans-color);
+}
+.map-color[data-faction="britons"] {
+    --map-color: var(--britons-color);
+}
+.map-color[data-faction="armenia"] {
+    --map-color: var(--armenia-color);
+}
+.map-color[data-faction="dacia"] {
+    --map-color: var(--dacia-color);
+}
+.map-color[data-faction="greek_cities"] {
+    --map-color: var(--greek-cities-color);
+}
+.map-color[data-faction="numidia"] {
+    --map-color: var(--numidia-color);
+}
+.map-color[data-faction="scythia"] {
+    --map-color: var(--scythia-color);
+}
+.map-color[data-faction="spain"] {
+    --map-color: var(--spain-color);
+}
+.map-color[data-faction="thrace"] {
+    --map-color: var(--thrace-color);
+}
+.map-color[data-faction="slave"] {
+    --map-color: var(--slave-color);
+}
+
+.faction-icon {
+    width: 150px;
+    height: 150px;
+}
+
+.culture-badge {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.faction-description {
+    white-space: pre-line;
+}
+
+.start-details-card {
+    background-color: var(--panel-bg-color);
+    border-color: var(--line-color);
+    overflow: hidden;
+}
+
+.start-details-sections {
+    grid-template-columns: 1fr 1.3fr 1fr;
+}
+
+.start-details-sections .details-section {
+    flex: 1;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5px;
+}
+.start-details-sections .details-section > small {
+    letter-spacing: .14em;
+}
+
+
+.start-details-sections .details-section:not(:last-child) {
+    border-right: 1px solid var(--line-color);
+}
+
+@media (max-width: 641px) {
+    .description-title {
+        text-align: center;
+    }
+    span.line {
+        text-align: center;
+        margin: 12px auto;
+    }
+    .start-details-sections {
+         grid-template-columns: 1fr;
+    }
+    .start-details-sections .details-section {
+        flex-direction: row;
+    }
+    .start-details-sections .details-section:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid var(--line-color);
+    }
+    .faction-description {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .faction-icon {
+        width: 100px;
+        height: 100px;
+    }
+}

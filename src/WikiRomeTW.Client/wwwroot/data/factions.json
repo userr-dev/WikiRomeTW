@@ -1,28 +1,28 @@
 [
   {
     "id": "romans_julii",
-    "name": "Julii",
+    "name": "The House of Julii",
     "culture": "roman",
     "startCapital": 5000,
     "difficulty": "low"
   },
   {
     "id": "romans_brutii",
-    "name": "Brutii",
+    "name": "The House of Brutii",
     "culture": "roman",
     "startCapital": 5000,
     "difficulty": "low"
   },
   {
     "id": "romans_scipii",
-    "name": "Scipii",
+    "name": "The House of Scipii",
     "culture": "roman",
     "startCapital": 5000,
     "difficulty": "low"
   },
   {
     "id": "romans_senate",
-    "name": "Romans Senate",
+    "name": "S.P.Q.R.",
     "culture": "roman",
     "startCapital": 5000,
     "difficulty": "unplayable"
@@ -43,7 +43,7 @@
   },
   {
     "id": "seleucid",
-    "name": "Seleucid",
+    "name": "The Seleucid Empire",
     "culture": "greek",
     "startCapital": 3000,
     "difficulty": "medium"
@@ -71,21 +71,21 @@
   },
   {
     "id": "gauls",
-    "name": "Gauls",
+    "name": "Gaul",
     "culture": "barbarian",
     "startCapital": 5000,
     "difficulty": "hard"
   },
   {
     "id": "germans",
-    "name": "Germans",
+    "name": "Germania",
     "culture": "barbarian",
     "startCapital": 5000,
     "difficulty": "hard"
   },
   {
     "id": "britons",
-    "name": "Britons",
+    "name": "Britannia",
     "culture": "barbarian",
     "startCapital": 5000,
     "difficulty": "medium"
@@ -106,7 +106,7 @@
   },
   {
     "id": "greek_cities",
-    "name": "Greek Cities",
+    "name": "The Greek Cities",
     "culture": "greek",
     "startCapital": 5000,
     "difficulty": "medium"
