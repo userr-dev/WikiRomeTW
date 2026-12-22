@@ -23,7 +23,7 @@
     {
         @foreach (var faction in _selectedCulture == FactionCulture.All ? _factions : _factions.Where(f => f.Culture == _selectedCulture))
         {
-            <NavLink class="nav-link d-flex" href="@($"/factions/{faction.Id}")">
+            <NavLink class="nav-link d-flex" href="@($"factions/{faction.Id}")">
                 <div class="card info-card w-100">
                     <div class="card-header border-0 bg-@(faction.Culture.ToString().ToLowerInvariant())-color">
                         <span>@faction.Culture</span>
